@@ -1,0 +1,9 @@
+Category,Quantity,Price
+Food,5,40
+Books,3,150
+Clothing,2,250
+Food,,60
+Books,4,120
+Clothing,2,250
+Electronics,3,500
+Food,invalid,30
